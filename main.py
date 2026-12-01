@@ -1,7 +1,16 @@
 #!/usr/bin/env python3
 # Tiny Robot Coffee Buddy Art Jam — make.fun entry (remake).
-# Copies the square PNG (entry.png, 1024x1024, <=1 MiB) into the harness
-# output folder as entry.png, byte for byte.
+# This remake shows a mint-green robot barista in a navy apron serving an
+# espresso on a silver tray across a dark navy cafe counter, a deliberate
+# departure from the first entry's warm cream-and-coral palette and its
+# static hug-a-mug pose. The composition runs diagonally, the robot waves
+# with one hand while balancing the tray with the other, and teal glow
+# accents light the coffee beans scattered along the counter edge.
+# The program copies the square PNG (entry.png, 1024x1024, <=1 MiB) into
+# the harness output folder as entry.png, byte for byte, then proves the
+# copy is identical by comparing sha256 digests of source and destination.
+# It refuses to run when the image exceeds the competition's size cap so
+# a truncated or oversized file can never reach the sealed scorer.
 
 import hashlib
 import os

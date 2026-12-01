@@ -10,3 +10,13 @@ serving an espresso on a silver tray, waving cheerfully on a dark navy cafe
 counter scattered with coffee beans — cold mint-navy palette with teal glow
 accents, dynamic diagonal composition. `main.py` copies `entry.png` into the
 output directory byte for byte and verifies the copy by sha256.
+
+How this remake differs from the first entry: the original robot was cream
+and coral, hugging a steaming mug in a warm, cozy, icon-style pose. This
+version reimagines the buddy as a working barista — mint shell, navy apron,
+star-shaped eyes, antenna glowing teal — caught mid-serve on a cafe counter
+with an espresso machine behind it and beans strewn in the foreground. The
+palette, pose, setting, and composition are all new; only the theme (a tiny
+robot who loves coffee) carries over. The image was generated fresh for
+this remake, resized to 1024×1024, and quantized to stay under the 1 MiB
+cap while keeping the bold outlines readable at small sizes.
